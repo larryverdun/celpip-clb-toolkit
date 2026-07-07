@@ -1,0 +1,35 @@
+{
+  "name": "celpip-clb-toolkit",
+  "version": "0.1.0",
+  "description": "Zero-dependency utilities for CELPIP-General test-takers: CELPIP <-> CLB level mapping, skill-gap analysis, and study-plan generation. Built to help newcomers preparing for Canadian permanent residency and citizenship.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "celpip",
+    "clb",
+    "canada",
+    "immigration",
+    "english-test",
+    "language-benchmark",
+    "esl",
+    "study-plan"
+  ],
+  "author": "larryverdun",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/larryverdun/celpip-clb-toolkit.git"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
